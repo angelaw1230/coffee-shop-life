@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>咖啡店人生 - Coffee Shop Life</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <header>
+            <h1>☕ 咖啡店人生 ☕</h1>
+            <p>經營你的咖啡店，成為富翁！</p>
+        </header>
+
+        <div class="game-content">
+            <div class="stats-panel">
+                <div class="stat">
+                    <span class="label">💰 金錢</span>
+                    <span class="value" id="money">$1000</span>
+                </div>
+                <div class="stat">
+                    <span class="label">⭐ 聲譽</span>
+                    <span class="value" id="reputation">50</span>
+                </div>
+                <div class="stat">
+                    <span class="label">👥 客戶</span>
+                    <span class="value" id="customers">10</span>
+                </div>
+                <div class="stat">
+                    <span class="label">☕ 咖啡豆</span>
+                    <span class="value" id="beans">50</span>
+                </div>
+            </div>
+
+            <div class="game-area">
+                <div class="coffee-shop">
+                    <div class="shop-counter">
+                        <h2>咖啡店櫃檯</h2>
+                        <div class="shop-display">
+                            ☕ 🏪 ☕
+                        </div>
+                    </div>
+
+                    <div class="actions">
+                        <h3>選擇行動</h3>
+                        <button class="action-btn" onclick="serveCoffee()">
+                            ☕ 製作咖啡 (+$50)
+                        </button>
+                        <button class="action-btn" onclick="buyCoffeeBeans()">
+                            📦 購買咖啡豆 (-$200)
+                        </button>
+                        <button class="action-btn" onclick="improveShop()">
+                            🏗️ 升級店鋪 (-$500)
+                        </button>
+                        <button class="action-btn" onclick="advertise()">
+                            📢 廣告宣傳 (-$300)
+                        </button>
+                    </div>
+                </div>
+
+                <div class="events-panel">
+                    <h3>最近事件</h3>
+                    <div class="log" id="eventLog">
+                        <p class="event-message">遊戲開始！開始製作咖啡吧！</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="progress-section">
+                <h3>商店等級</h3>
+                <div class="progress-bar">
+                    <div class="progress-fill" id="shopLevel" style="width: 20%"></div>
+                </div>
+                <p id="levelText">等級 1</p>
+            </div>
+        </div>
+
+        <footer>
+            <button class="reset-btn" onclick="resetGame()">🔄 重新開始</button>
+            <p>Created with ☕ | GitHub: angelaw1230/coffee-shop-life</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
